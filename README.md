@@ -1,2 +1,3 @@
-# github-final-project
-Simple Interest Calculator using Bash
+# Simple Interest Calculator
+A Bash script that calculates simple interest.
+Formula: Interest = Principal × Time × Rate
